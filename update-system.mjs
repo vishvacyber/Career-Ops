@@ -97,6 +97,7 @@ const SYSTEM_PATHS = [
   'tracker-columns-tests.mjs',
   'validate-portals.mjs',
   'updater-migration-tests.mjs',
+  'validate-system-paths-coverage.mjs',
   'batch/batch-prompt.md',
   'batch/batch-runner.sh',
   'batch/README.md',
